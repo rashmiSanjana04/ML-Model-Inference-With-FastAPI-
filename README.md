@@ -1,14 +1,14 @@
 # Iris Classification API (FastAPI + ML Model)
 
-## 📌 Problem
+## Problem
 Predict iris flower species (Setosa, Versicolor, Virginica) based on sepal & petal dimensions.
 
-## ⚡ Model
+## Model
 - Algorithm: RandomForestClassifier
 - Dataset: sklearn Iris dataset
 - Accuracy: ~95%
 
-## 🚀 How to Run
+## How to Run
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
